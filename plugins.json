@@ -1,0 +1,10 @@
+[
+    {
+        "internalName": "swamprs-plugin",
+        "hash": "43a206934875d1b82afe1ada482825797b376a3dfab5d6562f38237d41961b07",
+        "size": 8353, 
+        "plugins": ["net.runelite.client.plugins.automation.AutomationPlugin"],
+        "displayName": "Swamp RS",
+        "provider": "automation"
+    }
+]
